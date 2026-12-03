@@ -111,6 +111,8 @@ object EmployeePracticeTask {
     //3. Get only employee names in descending salary order.
     studentRecord.sortBy(_.salary).reverse.map(_.employeeName).foreach(println)
 
+    println("Hi Capgemini")
+
 
   }
 

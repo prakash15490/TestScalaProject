@@ -2,6 +2,6 @@
 <project version="4">
   <component name="ScalaCompilerConfiguration">
     <option name="separateProdTestSources" value="true" />
-    <profile name="sbt 1" modules="TestScalaProject,TestScalaProject.main,TestScalaProject.test" />
+    <profile name="sbt 1" modules="TestScalaProject,TestScalaProject.main,TestScalaProject.test,testscalaproject,testscalaproject.main,testscalaproject.test" />
   </component>
 </project>
